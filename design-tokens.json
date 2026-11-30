@@ -1,0 +1,62 @@
+{
+  "name": "mukashev-portfolio",
+  "direction": "Quiet paddock: racing identity kept (graphite, single red, skew, sector bar, mono telemetry labels) with the volume turned down.",
+  "color": {
+    "bg": "#0f1113",
+    "panel": "#14171a",
+    "panel-2": "#191c20",
+    "text": "#ecebe7",
+    "text-2": "#b9bcc0",
+    "muted": "#9a9ea4",
+    "faint": "#5a5f66",
+    "line": "rgba(255,255,255,0.09)",
+    "line-strong": "rgba(255,255,255,0.18)",
+    "red": "#d63a41",
+    "red-hover": "#e5484f"
+  },
+  "red-usage": "Signal only: stripe, eyebrow rule, numerals, arrows, dots, image corner, hover markers, primary button. Never large fills beyond the button.",
+  "typography": {
+    "sans": {
+      "family": "Manrope",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "use": "h1, h2, body, buttons"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "tracking": "0.08em",
+      "size": "8-11px",
+      "note": "replaces DM Mono, which lacks Cyrillic"
+    },
+    "scale": {
+      "h1": "clamp(54px, 6.6vw, 90px) / 700 / -0.06em",
+      "h2": "34px",
+      "body": "15-16px / 1.8-1.9"
+    }
+  },
+  "shape": {
+    "radius": "3px",
+    "button-chamfer": "12px bottom-right cut on primary button",
+    "skew": "-8deg on logo mark only"
+  },
+  "layout": {
+    "wrap": "1160px",
+    "gutter": "64px",
+    "section-padding": "72px 0 80px"
+  },
+  "toned-down": {
+    "noise": "opacity 0.05 (was 0.12)",
+    "top-stripe": "3px at 85% (was 4px)",
+    "glow": "dots 8px at 45% (was 12px at 80%)",
+    "image-corner": "56px / 2px (was 74px / 3px)",
+    "sector-bar": "3px, every 4th segment red (was 5px, every 3rd)"
+  },
+  "motion": {
+    "easing": "cubic-bezier(.22,.61,.36,1)",
+    "duration": "300-400ms",
+    "style": "small lifts, underline draw, red marker slides in; honors prefers-reduced-motion"
+  }
+}
